@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Hide scrollbar for Chrome, Safari and Edge */
+::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+    scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE, Edge */
+body {
+    -ms-overflow-style: none;
+}
+
+/* =========================
+   PAWLISH THEME VARIABLES
+========================= */
+
+:root {
+    --color-primary: #CDB4DB;
+    /* Lavender */
+    --color-secondary: #BDE0C4;
+    /* Mint */
+    --color-accent: #FF8FA3;
+    /* Coral */
+    --color-dark: #2B2B2B;
+    --color-cream: #FFF8F2;
+}
+
+/* =========================
+   BASE STYLES
+========================= */
+
+body {
+    background-color: var(--color-cream);
+    color: var(--color-dark);
+    font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Poppins', sans-serif;
+}
+
